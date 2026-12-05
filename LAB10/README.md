@@ -3,7 +3,7 @@
 - Họ và tên: Bùi Thị Mỹ Linh
 - MSSV: 1150080145
 - Lớp: CNPM2
-- Video thực hành: Đang cập nhật
+- Video thực hành: https://youtu.be/MwiupSQAqT4
 
 ## Nội dung đã làm
 - Viết project Java Swing Maven thực hiện 6 thuật toán mã hóa cổ điển: Caesar, Vigenere, Playfair, Rail Fence, Hoán vị cột và Autokey.
