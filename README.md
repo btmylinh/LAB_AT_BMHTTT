@@ -13,7 +13,7 @@
 | Lab 4 | Khảo sát mạng và quét cổng với Nmap | https://youtu.be/kcKABGwdmGI | [lab4](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab4) |
 | Lab 5 | Thiết lập mô hình tường lửa pfSense | https://youtu.be/Pl_yr3ZKtGg | [lab5](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab5) |
 | Lab 6 | Xác thực Active Directory và chính sách truy cập trên pfSense | https://www.youtube.com/watch?v=6-94BqEIed8 | [lab6](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab6) |
-| Lab 7 | Xây dựng chính sách Web Protection trên pfSense + Web Proxy | Đang cập nhật | [lab7](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab7) |
+| Lab 7 | Xây dựng chính sách Web Protection trên pfSense + Web Proxy | https://youtu.be/zxZFbVo4t-U | [lab7](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab7) |
 | Lab 8 | Tấn công Local DNS Spoofing và Cache Poisoning | https://youtu.be/iRExt-I9g80 | [lab8](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab8) |
 | Lab 9 | Tấn công Remote DNS Cache Poisoning trên môi trường cô lập | https://youtu.be/ObRPFBMQRHQ | [lab9](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab9) |
 | Lab 10 | Mã hóa đối xứng cổ điển và thám mã bằng Java Swing | https://youtu.be/MwiupSQAqT4 | [lab10](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab10) |
