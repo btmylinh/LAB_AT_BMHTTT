@@ -3,7 +3,7 @@
 - Họ và tên: Bùi Thị Mỹ Linh
 - MSSV: 1150080145
 - Lớp: CNPM2
-- Video thực hành: Đang cập nhật
+- Video thực hành: https://youtu.be/EQXbbHqeZOU
 
 ## Nội dung đã làm
 - Xây dựng project Java Swing `LAB4_DHSocket` mô phỏng trao đổi khóa Diffie-Hellman giữa Alice và Bob qua file khóa công khai `.pub`, sinh khóa chung và mã hóa trên form DESCS.
