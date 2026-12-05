@@ -3,7 +3,7 @@
 - Họ và tên: Bùi Thị Mỹ Linh
 - MSSV: 1150080145
 - Lớp: CNPM2
-- Video thực hành: Đang cập nhật
+- Video thực hành: https://youtu.be/ObRPFBMQRHQ
 
 ## Nội dung đã làm
 - Chuyển máy Kali sang mạng riêng ATTACKNET (`10.10.0.0/24`) không nghe lén trực tiếp được nhánh DNSLAB.
