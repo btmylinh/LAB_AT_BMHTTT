@@ -3,7 +3,7 @@
 - Họ và tên: Bùi Thị Mỹ Linh
 - MSSV: 1150080145
 - Lớp: CNPM2
-- Video thực hành: Đang cập nhật
+- Video thực hành: https://youtu.be/_vm0OvQwuIs
 
 ## Nội dung đã làm
 - Xây dựng project Maven `LAB2_MaHoaHienDai` gồm các form: DES, TripleDES, AES-GCM (có đăng ký/đăng nhập tài khoản băm PBKDF2 trên SQL Server), RC4, Twofish (thư viện BouncyCastle) và AES-CTR.
