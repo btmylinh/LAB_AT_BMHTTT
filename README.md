@@ -18,5 +18,5 @@
 | Lab 9 | Tấn công Remote DNS Cache Poisoning trên môi trường cô lập | https://youtu.be/ObRPFBMQRHQ | [lab9](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab9) |
 | Lab 10 | Mã hóa đối xứng cổ điển và thám mã bằng Java Swing | https://youtu.be/MwiupSQAqT4 | [lab10](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab10) |
 | Lab 11 | Mã hóa đối xứng hiện đại (DES, 3DES, AES, RC4, Twofish) | https://youtu.be/_vm0OvQwuIs | [lab11](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab11) |
-| Lab 12 | Mã hóa khóa công khai RSA, ECC, hệ mã lai và chữ ký số ECDSA | Đang cập nhật | [lab12](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab12) |
+| Lab 12 | Mã hóa khóa công khai RSA, ECC, hệ mã lai và chữ ký số ECDSA | https://youtu.be/sNe8MGtf3rI | [lab12](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab12) |
 | Lab 13 | Trao đổi khóa Diffie-Hellman và TCP Socket kết hợp SQL Server | https://youtu.be/EQXbbHqeZOU | [lab13](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab13) |
