@@ -3,7 +3,7 @@
 - Họ và tên: Bùi Thị Mỹ Linh
 - MSSV: 1150080145
 - Lớp: CNPM2
-- Video thực hành: Đang cập nhật
+- Video thực hành: https://youtu.be/iRExt-I9g80
 
 ## Nội dung đã làm
 - Cấu hình nhánh mạng cô lập DNSLAB trên pfSense, dựng máy DNS-SERVER chạy BIND9, máy Victim và máy Kali.
