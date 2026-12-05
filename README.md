@@ -20,3 +20,6 @@
 | Lab 11 | Mã hóa đối xứng hiện đại (DES, 3DES, AES, RC4, Twofish) | https://youtu.be/_vm0OvQwuIs | [lab11](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab11) |
 | Lab 12 | Mã hóa khóa công khai RSA, ECC, hệ mã lai và chữ ký số ECDSA | https://youtu.be/sNe8MGtf3rI | [lab12](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab12) |
 | Lab 13 | Trao đổi khóa Diffie-Hellman và TCP Socket kết hợp SQL Server | https://youtu.be/EQXbbHqeZOU | [lab13](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab13) |
+
+## File báo cáo tổng hợp
+- [TongHop_Lab_ATBMHTTT_cnpm2_1150080145_BuiThiMyLinh.docx](./TongHop_Lab_ATBMHTTT_cnpm2_1150080145_BuiThiMyLinh.docx)
