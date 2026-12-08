@@ -3,7 +3,7 @@
 - Họ và tên: Bùi Thị Mỹ Linh
 - MSSV: 1150080145
 - Lớp: CNPM2
-- Video thực hành: Đang cập nhật
+- Video thực hành: https://youtu.be/sNe8MGtf3rI
 
 ## Nội dung đã làm
 - Xây dựng project Java Swing `LAB3_MaHoaKhoaCongKhai` trên NetBeans gồm 4 chức năng chính: mã hóa RSA, mã hóa đường cong Elliptic ECC, mã hóa lai RSA + AES và ký số/kiểm tra chữ ký ECDSA.
