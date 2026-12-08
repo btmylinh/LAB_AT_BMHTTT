@@ -18,3 +18,6 @@
 | Lab 9 | Tấn công Remote DNS Cache Poisoning trên môi trường cô lập | https://youtu.be/ObRPFBMQRHQ | [lab9](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab9) |
 | Lab 10 | Mã hóa đối xứng cổ điển và thám mã bằng Java Swing | https://youtu.be/MwiupSQAqT4 | [lab10](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab10) |
 | Lab 12 | Mã hóa khóa công khai RSA, ECC, hệ mã lai và chữ ký số ECDSA | https://youtu.be/sNe8MGtf3rI | [lab12](https://github.com/btmylinh/LAB_AT_BMHTTT/tree/lab12) |
+
+## File báo cáo tổng hợp nộp môn học
+- [1150080145_BuiThiMyLinh_CNPM2_ATBMHTTT.docx](./1150080145_BuiThiMyLinh_CNPM2_ATBMHTTT.docx)
